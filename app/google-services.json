@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "866086390903",
+    "firebase_url": "https://lab4-seg2105-3c647-default-rtdb.firebaseio.com",
+    "project_id": "lab4-seg2105-3c647",
+    "storage_bucket": "lab4-seg2105-3c647.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866086390903:android:5c94ab40e6f059495eca72",
+        "android_client_info": {
+          "package_name": "com.example.lab4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDkjWmufvPAnPUeYV8cY2IJTrbHLkS5X0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
